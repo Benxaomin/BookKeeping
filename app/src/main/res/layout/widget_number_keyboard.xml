@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/keyboard_bg"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- 第一行: 1 2 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/key_height"
+        android:layout_marginBottom="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/key_1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="1"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="2"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="3"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+    </LinearLayout>
+
+    <!-- 第二行: 4 5 6 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/key_height"
+        android:layout_marginBottom="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/key_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="4"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="5"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_6"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="6"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+    </LinearLayout>
+
+    <!-- 第三行: 7 8 9 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/key_height"
+        android:layout_marginBottom="4dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/key_7"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="7"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_8"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="8"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_9"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="9"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+    </LinearLayout>
+
+    <!-- 第四行: . 0 退格 确认 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/key_height"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/key_dot"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="."
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <Button
+            android:id="@+id/key_0"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:text="0"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_keyboard" />
+
+        <ImageButton
+            android:id="@+id/key_backspace"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_keyboard_key"
+            android:contentDescription="退格"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_backspace" />
+
+        <Button
+            android:id="@+id/key_confirm"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/save"
+            android:textColor="@color/text_white"
+            android:textSize="@dimen/text_large"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>

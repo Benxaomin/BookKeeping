@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">记账本</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">首页</string>
+    <string name="nav_bill">明细</string>
+    <string name="nav_stats">统计</string>
+
+    <!-- 首页 -->
+    <string name="today">今日</string>
+    <string name="today_income">今日收入</string>
+    <string name="today_expense">今日支出</string>
+    <string name="income_btn">收入 +</string>
+    <string name="expense_btn">支出 -</string>
+    <string name="account_balance">账户余额</string>
+    <string name="recent_records">最近流水</string>
+    <string name="no_records">暂无记录</string>
+    <string name="hidden_amount">****</string>
+
+    <!-- 账户 -->
+    <string name="account_cash">现金</string>
+    <string name="account_bank">银行卡</string>
+    <string name="account_wechat">微信</string>
+    <string name="account_alipay">支付宝</string>
+
+    <!-- 记账页 -->
+    <string name="add_record">记一笔</string>
+    <string name="edit_record">编辑记录</string>
+    <string name="tab_expense">支出</string>
+    <string name="tab_income">收入</string>
+    <string name="hint_note">添加备注（选填）</string>
+    <string name="hint_payer">输入汇款人信息（姓名/微信号/手机号）</string>
+    <string name="save">保存</string>
+    <string name="select_date">选择日期</string>
+
+    <!-- 收入分类 -->
+    <string name="cat_income_transfer">客户汇款</string>
+    <string name="cat_income_sales">营业收入</string>
+
+    <!-- 支出分类 -->
+    <string name="cat_expense_purchase">进货采购</string>
+    <string name="cat_expense_rent">房租水电</string>
+    <string name="cat_expense_salary">人工工资</string>
+    <string name="cat_expense_transport">运输物流</string>
+    <string name="cat_expense_food">餐饮招待</string>
+    <string name="cat_expense_other">杂费其他</string>
+
+    <!-- 账单明细 -->
+    <string name="bill_title">账单明细</string>
+    <string name="tab_day">按日</string>
+    <string name="tab_week">按周</string>
+    <string name="tab_month">按月</string>
+    <string name="total_income">总收入</string>
+    <string name="total_expense">总支出</string>
+    <string name="profit">利润</string>
+    <string name="net_profit">净利润</string>
+    <string name="delete_confirm_title">确认删除</string>
+    <string name="delete_confirm_msg">确定要删除这条记录吗？</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+
+    <!-- 统计 -->
+    <string name="stats_title">统计概览</string>
+    <string name="by_month">按月</string>
+    <string name="by_year">按年</string>
+    <string name="expense_composition">支出构成</string>
+    <string name="year_format">%d年</string>
+    <string name="month_format">%d年%d月</string>
+
+    <!-- 通用 -->
+    <string name="currency_symbol">￥</string>
+    <string name="amount_format">￥%.2f</string>
+    <string name="percent_format">%.1f%%</string>
+</resources>

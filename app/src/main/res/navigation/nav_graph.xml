@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.bookkeeping.ui.home.HomeFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/navigation_bill"
+        android:name="com.bookkeeping.ui.bill.BillFragment"
+        android:label="@string/nav_bill" />
+
+    <fragment
+        android:id="@+id/navigation_stats"
+        android:name="com.bookkeeping.ui.stats.StatsFragment"
+        android:label="@string/nav_stats" />
+
+</navigation>

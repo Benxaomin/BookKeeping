@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BookKeeping" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/income_green</item>
+        <item name="colorOnSecondary">@color/text_white</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <!-- Text appearance overrides for larger fonts -->
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+
+    <!-- 对话框主题 -->
+    <style name="Theme.BookKeeping.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:textSize">@dimen/text_body</item>
+    </style>
+
+    <!-- 底部导航文字样式 -->
+    <style name="BottomNavTextActive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BottomNavTextInactive" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">14sp</item>
+    </style>
+
+</resources>

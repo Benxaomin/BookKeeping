@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="primary">#1A3A5C</color>
+    <color name="primary_dark">#0F2940</color>
+    <color name="primary_light">#2196F3</color>
+    <color name="primary_variant">#1565C0</color>
+
+    <!-- 功能色 -->
+    <color name="income_green">#4CAF50</color>
+    <color name="income_green_dark">#388E3C</color>
+    <color name="income_green_light">#E8F5E9</color>
+    <color name="expense_red">#F44336</color>
+    <color name="expense_red_dark">#D32F2F</color>
+    <color name="expense_red_light">#FFEBEE</color>
+    <color name="profit_blue">#2196F3</color>
+    <color name="profit_blue_light">#E3F2FD</color>
+    <color name="warning_orange">#FF9800</color>
+
+    <!-- 背景色 -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- 文本色 -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- 分割线 -->
+    <color name="divider">#E0E0E0</color>
+
+    <!-- 键盘 -->
+    <color name="keyboard_bg">#ECEFF1</color>
+    <color name="keyboard_key_bg">#FFFFFF</color>
+    <color name="keyboard_key_pressed">#E0E0E0</color>
+
+    <!-- 账户卡片背景 -->
+    <color name="account_cash_bg">#FFF3E0</color>
+    <color name="account_bank_bg">#E3F2FD</color>
+    <color name="account_wechat_bg">#E8F5E9</color>
+    <color name="account_alipay_bg">#E8EAF6</color>
+</resources>
